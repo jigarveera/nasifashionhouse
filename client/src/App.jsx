@@ -119,25 +119,25 @@ export default function App() {
 
   return (
     <div className="app-shell">
-      <NavigationBar shopSearch={shopSearch} setShopSearch={setShopSearch} shopSearchDocked={shopSearchDocked} shopSearchDockRef={shopSearchDockRef} authOpen={authOpen} previewProfile={previewProfile} onProfileClick={() => { setShoppingPanel(null); setAuthOpen(true); }} activePanel={shoppingPanel} onOpenPanel={openShoppingPanel} onClosePanel={closeShoppingPanel} cartCount={Object.values(bagLines).reduce((total, quantity) => total + quantity, 0)} wishlistCount={Object.values(favorites).filter(Boolean).length} />
+      {/* <NavigationBar shopSearch={shopSearch} setShopSearch={setShopSearch} shopSearchDocked={shopSearchDocked} shopSearchDockRef={shopSearchDockRef} authOpen={authOpen} previewProfile={previewProfile} onProfileClick={() => { setShoppingPanel(null); setAuthOpen(true); }} activePanel={shoppingPanel} onOpenPanel={openShoppingPanel} onClosePanel={closeShoppingPanel} cartCount={Object.values(bagLines).reduce((total, quantity) => total + quantity, 0)} wishlistCount={Object.values(favorites).filter(Boolean).length} /> */}
       <Suspense fallback={<Loader />}>
         <Routes>
-          <Route path="/" element={<MobileHomePage {...merchandiseActions} search={shopSearch} setSearch={setShopSearch} searchDocked={shopSearchDocked} setSearchDocked={setShopSearchDocked} searchMainRef={shopSearchMainRef} />} />
+          {/* <Route path="/" element={<MobileHomePage {...merchandiseActions} search={shopSearch} setSearch={setShopSearch} searchDocked={shopSearchDocked} setSearchDocked={setShopSearchDocked} searchMainRef={shopSearchMainRef} />} />
           <Route path="/shop" element={<MobileShopPage {...merchandiseActions} search={shopSearch} setSearch={setShopSearch} searchDocked={shopSearchDocked} setSearchDocked={setShopSearchDocked} searchMainRef={shopSearchMainRef} />} />
           <Route path="/product/:slug" element={<MobileProductPage {...merchandiseActions} />} />
           <Route path="/checkout/payment" element={<PaymentPage bagLines={bagLines} address={selectedAddress} onOpenCart={() => openShoppingPanel('cart')} />} />
           <Route path="/order-confirmation" element={<OrderConfirmationPage />} />
           {legalPages.map((page) => <Route key={page.slug} path={`/${page.slug}`} element={<PolicyPage page={page} />} />)}
-          <Route path="*" element={<MobileHomePage {...merchandiseActions} search={shopSearch} setSearch={setShopSearch} searchDocked={shopSearchDocked} setSearchDocked={setShopSearchDocked} searchMainRef={shopSearchMainRef} />} />
+          <Route path="*" element={<MobileHomePage {...merchandiseActions} search={shopSearch} setSearch={setShopSearch} searchDocked={shopSearchDocked} setSearchDocked={setShopSearchDocked} searchMainRef={shopSearchMainRef} />} /> */}
 
-           {/* <Route path='/' element={<ComingSoonPage />} /> */}
+           <Route path='/' element={<ComingSoonPage />} />
         </Routes>
       </Suspense>
-      <NewsletterSection />
+      {/* <NewsletterSection />
       <Footer />
       <BottomNavigation activePanel={shoppingPanel} onOpenPanel={openShoppingPanel} onClosePanel={closeShoppingPanel} cartCount={Object.values(bagLines).reduce((total, quantity) => total + quantity, 0)} wishlistCount={Object.values(favorites).filter(Boolean).length} />
       <AnimatePresence>{authOpen && <AuthSheet onClose={closeAuth} onVerified={setPreviewProfile} onSignOut={signOutPreview} previewProfile={previewProfile} />}</AnimatePresence>
-      <AnimatePresence>{shoppingPanel && <ShoppingSheet key={shoppingPanel} kind={shoppingPanel} onClose={closeShoppingPanel} bagLines={bagLines} changeQuantity={changeQuantity} favorites={favorites} toggleFavorite={toggleFavorite} addresses={addresses} selectedAddressId={selectedAddressId} onSelectAddress={setSelectedAddressId} onSaveAddress={saveAddress} previewProfile={previewProfile} />}</AnimatePresence>
+      <AnimatePresence>{shoppingPanel && <ShoppingSheet key={shoppingPanel} kind={shoppingPanel} onClose={closeShoppingPanel} bagLines={bagLines} changeQuantity={changeQuantity} favorites={favorites} toggleFavorite={toggleFavorite} addresses={addresses} selectedAddressId={selectedAddressId} onSelectAddress={setSelectedAddressId} onSaveAddress={saveAddress} previewProfile={previewProfile} />}</AnimatePresence> */}
     </div>
   );
 }
