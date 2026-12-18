@@ -24,3 +24,5 @@ The catalog and journal are explicit preview fixtures in [`src/data/catalog.js`]
 Remote editorial photos use Unsplash image URLs. Product cards fall back to a local placeholder if an image fails to load. Replace fixture media and copy with licensed store assets and live catalog responses before launch.
 
 The legal pages in [`src/data/legalPages.js`](src/data/legalPages.js) describe the current preview. Add the merchant's confirmed return window, refund timing, cancellation cutoff, and delivery terms before activating checkout.
+
+// testing out inital pushes
